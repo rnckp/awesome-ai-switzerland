@@ -2,13 +2,15 @@
 
 [Back to Awesome AI Switzerland](README.md#hack-apertus-projects).
 
-Selected projects from [Hack Apertus](https://hackapertus.ch/), reviewed October 9–November 18, 2026. Inclusion requires an explicit code licence, project-specific documentation, substantive implementation and concrete Apertus use. These are community prototypes and research tools; software and reported results were not independently tested.
+Selected projects from [Hack Apertus](https://hackapertus.ch/), reviewed October 9–November 27, 2026. Inclusion requires an explicit code licence, project-specific documentation, substantive implementation and concrete Apertus use. These are community prototypes and research tools; software and reported results were not independently tested.
 
-The [official Hack Apertus project overview](https://hackapertus.ch/projects/overview) is the companion catalog maintained by the organizers. All 224 online-project records in its November 8 data snapshot were compared with this list on November 12. Projects without public reusable code, a clear code licence, substantive documentation or demonstrated Apertus use are omitted here; this list also retains qualifying projects found outside that catalog.
+The [official Hack Apertus project overview](https://hackapertus.ch/projects/overview) is the companion catalog maintained by the organizers. Its November 21 snapshot includes 224 online submissions and 21 Liebefeld projects. This list also includes qualifying projects found outside that catalog.
 
 **Code is Apache-2.0 unless stated otherwise.** Datasets, models, dependencies and source materials retain their own terms; licence notices without bundled licence text are identified separately.
 
 The online round closed on **October 16, 2026**; the separate [Liebefeld on-site event](https://hackapertus.ch/regions/bern-liebefeld) ran on **October 18–19**. The [published Liebefeld results](https://app.sprintd.org/events/hack-apertus-liebefeld) identify **ArchAI / EDUCATION first, B2Bern / Stregoni second, and Parlamentsthemen / Invincibles third**. Online awards were [announced on October 23](https://hackapertus.ch/online-hack); verified placements are noted beside the mapped projects. Checked **October 24, 2026**. Note that this list is independent and community-run and in no way associated with the official organisations. Directory inclusion therefore does not establish anything (e.g. submission acceptance, award etc).
+
+The organizers list the next [Zurich on-site round](https://hackapertus.ch/regions/zurich) for **November 27–28**, with challenges from Digitec Galaxus, Suva and ti&m.
 
 <details>
 <summary><strong>Table of Contents</strong></summary>
@@ -88,7 +90,7 @@ The online round closed on **October 16, 2026**; the separate [Liebefeld on-site
 - [booklet-check](https://github.com/StuartYo/hack-apertus) — Voting-booklet NLI with local lexical/embedding retrieval, Apertus classification and evidence restored from PDF text.
 - [Büchli](https://github.com/kaiser-data/hack-apertus-booklet-nli) — Multilingual voting-booklet claim checking with hybrid retrieval, Apertus decisions, page citations and visual evidence review.
 - [ClaimLens](https://github.com/Xa4-wi/HackApertus) — Voting-booklet claim checking with Apertus 1.5, source-relative labels, quotations and PDF pages in German, French and Italian.
-- [Fact Attack](https://github.com/JJukic/Apertus-Team-Fact-Attack-2026) — **Online Track 2A runner-up.** Multilingual voting-booklet claim verification with Apertus 1.5, hybrid page retrieval and cited evidence. The report identifies AGPL obligations for the PyMuPDF-based image.
+- [Fact Attack](https://github.com/JJukic/Apertus-Team-Fact-Attack-2026) — **Online Track 2A runner-up.** Multilingual voting-booklet claim verification with Apertus 1.5, hybrid page retrieval and cited evidence. A [student follow-up](https://github.com/SheylaSam/fact-attack-genai) adds source selection and reports results from one held-out evaluation. Both projects document AGPL obligations for their PyMuPDF-based images.
 - [GeaNaVid](https://github.com/NWichter/Hack_Apertus_2A_GeaNaVid) — Voting-booklet claim classification with Apertus 1.5, vote-scoped retrieval, cross-language translation, sentence/page evidence and recorded evaluation runs.
 - [kanhe](https://github.com/hoongyu/kanhe) — Multilingual voting-booklet classification with Apertus 1.5, BM25 retrieval, checked quotations and cached evaluation responses.
 - [OpenAlps](https://github.com/rohIta-k/OpenAlps) — Multilingual voting-booklet NLI with Apertus 1.5 8B/70B, hybrid retrieval and evidence-selection experiments.
@@ -141,7 +143,6 @@ The online round closed on **October 16, 2026**; the separate [Liebefeld on-site
 
 - [Clausus](https://github.com/jou2512/clausus) — Confidential-content masking for text, slides and Swiss German audio, with Apertus detection, reversible placeholders and request receipts; evaluation reports residual leaks.
 - [Redacta](https://github.com/kangraemin/redacta-apertus/tree/main/track_2b) — Swiss court-decision redaction proposals with rules, Apertus, clerk review and synthetic-name evaluation; identities can be missed.
-- [Riserbo](https://github.com/AliceMessi/riserbo) — Reversible Swiss/Italian personal-data redaction with rules and local Apertus 1.5, including indirect identifiers; synthetic evaluation reports residual leaks.
 - [Schild](https://github.com/ShenJun93/hack-apertus-schild/tree/main/track_2b) — Swiss personal-data redaction gateway with identifier rules, Apertus 1.5 detection and reversible placeholders; reported evaluations retain residual leaks.
 - [Treuhand Shield](https://github.com/ctmakc/treuhand-shield) — Swiss fiduciary-document proxy with identifier rules, Apertus entity detection, reversible placeholders and audit records; detection is probabilistic.
 - [Velum](https://github.com/calderbuild/velum) — Swiss court-decision anonymisation with Apertus entity detection, court-specific rules, deterministic edits and human review.
