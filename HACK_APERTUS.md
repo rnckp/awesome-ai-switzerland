@@ -2,20 +2,19 @@
 
 [Back to Awesome AI Switzerland](README.md#hack-apertus-projects).
 
-Selected projects from [Hack Apertus](https://hackapertus.ch/), reviewed October 9–November 27, 2026. Inclusion requires an explicit code licence, project-specific documentation, substantive implementation and concrete Apertus use. These are community prototypes and research tools; software and reported results were not independently tested.
+Selected projects from [Hack Apertus](https://hackapertus.ch/), reviewed October 9–November 29, 2026. Inclusion requires an explicit code licence, project-specific documentation, substantive implementation and concrete Apertus use. This independent directory covers community prototypes and research tools based on published sources.
 
 The [official Hack Apertus project overview](https://hackapertus.ch/projects/overview) is the companion catalog maintained by the organizers. Its November 21 snapshot includes 224 online submissions and 21 Liebefeld projects. This list also includes qualifying projects found outside that catalog.
 
 **Code is Apache-2.0 unless stated otherwise.** Datasets, models, dependencies and source materials retain their own terms; licence notices without bundled licence text are identified separately.
 
-The online round closed on **October 16, 2026**; the separate [Liebefeld on-site event](https://hackapertus.ch/regions/bern-liebefeld) ran on **October 18–19**. The [published Liebefeld results](https://app.sprintd.org/events/hack-apertus-liebefeld) identify **ArchAI / EDUCATION first, B2Bern / Stregoni second, and Parlamentsthemen / Invincibles third**. Online awards were [announced on October 23](https://hackapertus.ch/online-hack); verified placements are noted beside the mapped projects. Checked **October 24, 2026**. Note that this list is independent and community-run and in no way associated with the official organisations. Directory inclusion therefore does not establish anything (e.g. submission acceptance, award etc).
-
-The organizers list the next [Zurich on-site round](https://hackapertus.ch/regions/zurich) for **November 27–28**, with challenges from Digitec Galaxus, Suva and ti&m.
+The online round closed on **October 16, 2026**, with [awards announced on October 23](https://hackapertus.ch/online-hack). The [Liebefeld on-site round](https://hackapertus.ch/regions/bern-liebefeld) ran on **October 18–19**. Its [published results](https://app.sprintd.org/events/hack-apertus-liebefeld) list **ArchAI / EDUCATION first, B2Bern / Stregoni second, and Parlamentsthemen / Invincibles third**.
 
 <details>
 <summary><strong>Table of Contents</strong></summary>
 
 <ul>
+  <li><a href="#zurich-on-site-projects">Zürich on-site projects</a></li>
   <li><a href="#liebefeld-on-site-projects">Liebefeld on-site projects</a></li>
   <li><a href="#evaluation">Evaluation</a></li>
   <li><a href="#document-understanding-and-grounded-answers">Document understanding and grounded answers</a></li>
@@ -28,6 +27,36 @@ The organizers list the next [Zurich on-site round](https://hackapertus.ch/regio
 </ul>
 
 </details>
+
+## Zurich on-site projects
+
+The [Zürich round](https://hackapertus.ch/regions/zurich) took place on **November 27–28, 2026**, at the AI Startup Center at Technopark Zürich. The [three partner challenges](https://app.sprintd.org/events/hack-apertus-zurich/cases) covered product images, court decisions and e-banking. The [event recap](https://app.sprintd.org/events/hack-apertus-zurich) listed winners as forthcoming on November 29. The projects below come from public team repositories.
+
+### Digitec Galaxus product-image classification
+
+- [aperture](https://github.com/MustafaNatur/aperture-galaxus) — Combines SigLIP2 image tokens and catalogue text in a fine-tuned Apertus 1.5 8B classifier with a single scoring pass over all six dimensions. Reports product-level held-out results and throughput.
+- [BYMO](https://github.com/nathan-bymo/bymo-hack) — Trains an Apertus 1.5 8B decoder on projected vision features and catalogue metadata. Compares mixed-encoder and SigLIP variants with prompted Apertus baselines. Competition data and encoder weights have separate terms.
+- [HG Hackers](https://github.com/Hudson-Goodman/hg-hackers-apertus-galaxus) — Visual-Jev pairs an Apertus 1.5 8B LoRA adapter and multiple-choice prediction head with orientation and OCR features. Reports product-grouped validation and single-pass inference timings.
+- [NoIdea](https://github.com/neelshah261/NoIdea-galaxus) — Combines prompted Apertus 1.5 70B with vision helpers routed by label dimension. Publishes routing configurations, scoring code and reported competition results.
+- [PrismAI](https://github.com/ahmadtabsho/zurich-galaxus) — Compares Apertus 1.5 8B as the decision model over projected vision features with a late-fusion classifier. The [team's model card](https://huggingface.co/khrystynaklochko/prism-ai-apertus-vision) documents weights and experiment variants.
+- [ShipHappens](https://github.com/Kai360-dot/galaxus-hackathon-challenge) — Compares separate heads over frozen Apertus 1.5 8B hidden states with a LoRA image classifier and DINOv2/OCR helpers. Reports holdout and public leaderboard results.
+
+### Suva accident-insurance case law
+
+- [APerturbUs](https://github.com/ilaria-nissotti/hackapertus-suva-niki) — Triage and review workspace for Swiss Federal Supreme Court rulings, with Apertus 1.5 70B drafts, a searchable library of approved summaries and optional audio briefings. The team evaluated triage and left summary quality unmeasured.
+- [Briefcase](https://github.com/beSaif/briefcase) — Ranks rulings by accident-insurance relevance and uses Apertus 1.5 70B for German and French summaries with citation checks. Reports cross-quarter ranking and summary evaluation.
+- [iudicatum](https://github.com/HackApertus-Zurich/backend) — Scores rulings and produces German and French digests with Apertus 1.5 70B, with a separate 8B path for daily triage. Published evaluation covers the 70B pipeline. [Frontend](https://github.com/HackApertus-Zurich/frontend).
+- [Lex Aperta](https://github.com/PaulPerpetual/ApertusHackathon) — Uses Apertus 1.5 70B for relevance ranking and German and French drafts, with held-out summary checks against Suva examples.
+- [Praecedens](https://github.com/VocareVoice/suva-vocare) — Apertus 1.5 70B relevance triage and bilingual summaries with glossary and factual checks. The authors report factual errors in held-out summaries.
+- [Precedent](https://github.com/Uthereal-Labs/zurich-suva-precedent) — Team KnowledgeObjects extracts court claims and legal rules with source quotations, then combines rules and an Apertus relevance agent to shortlist rulings and draft bilingual summaries.
+- [Suva Scout](https://github.com/Apertus-NGA/suva-scout) — Filters rulings by court metadata and uses Apertus 1.5 70B to explain relevance and draft German and French summaries. A filtered ruling remains marked unassessed.
+
+### ti&m TrustRoom e-banking prototypes
+
+- [Aperta](https://github.com/jswld/apertus-hack) — Uses Apertus 1.5 70B to answer questions over mock banking data, extract bill details and explain cash-flow forecasts computed in code. Publishes recorded 8B and 70B evaluations.
+- [Make Apertus Great](https://github.com/gusevm1/make-apertus-great) — Builds editable dashboards, charts and chat over ti&m's mock banking API. Apertus 1.5 70B selects tools, plans views and writes explanations. Evaluation uses demo customers.
+- [Trustli](https://github.com/NWichter/Trustli) — Team Latent uses Apertus 1.5 8B to select analyses and explain results, with deterministic calculations and links to supporting transactions. Runs against ti&m's mock banking API.
+- [TrustRoom — Stregoni](https://github.com/RenatoMignone/hack-apertus-zurich-stregoni-trustroom) — Text and voice interface with Apertus 1.5 8B tool routing, editable charts and transaction-backed answers over mock banking data. Publishes gateway-run evaluation records.
 
 ## Liebefeld on-site projects
 
@@ -176,7 +205,6 @@ The organizers list the next [Zurich on-site round](https://hackapertus.ch/regio
 - [Los emal!](https://github.com/Alise441/los-emal) — Zurich German listening practice with Apertus dialogue, comprehension feedback, speech tools and everyday scenarios; generated dialect lacks native-speaker evaluation.
 - [Meditations RAG](https://github.com/YingzhiVA/meditations-Apertus-RAG) — Retrieves Marcus Aurelius passages through Apertus query transformation and safety routing, with source text and an evaluation workflow; English-only, small single-rater evaluation.
 - [PrepTalk](https://github.com/ghwiegand/PrepTalk) — Apertus apprenticeship-interview coach in German, French and Italian, with rubric-based feedback, a terminal UI and evaluation tooling.
-- [SmartStart Coach — AI-Powerd job interview](https://github.com/bouchnafoumayma-gif/SmartStart-Coach/tree/main/track_2a) — Apprenticeship-interview practice with Apertus 1.5 8B, deterministic question flow and rubric-based feedback. Recorded live checks cover French; German/Italian validation and exclusion of distress answers from scoring remain outstanding.
 - [SmartStart](https://github.com/Henryhuangsice/smartstart-hackapertus) — Apertus interview coach with adaptive follow-ups, FHGR rubric retrieval, a web UI and separate assessment/consistency evaluations.
 - [SONA Isochron](https://github.com/SONALAB-EU/sona-isochron) — **Online Track 2B third place, team SONALAB.** Apertus translates and shortens dubbing lines into German/French, with length budgets, meaning checks and repair-loop experiments.
 - [Zusage](https://github.com/shi1720/zusage) — Apertus 1.5 8B interview coach for Swiss apprenticeships, with a web interface and separate offline-demo and real-inference modes.
