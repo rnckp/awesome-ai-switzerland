@@ -14,6 +14,7 @@ The online round closed on **October 16, 2026**, with [awards announced on Octob
 <summary><strong>Table of Contents</strong></summary>
 
 <ul>
+  <li><a href="#basel-on-site-projects">Basel on-site projects</a></li>
   <li><a href="#zurich-on-site-projects">Zürich on-site projects</a></li>
   <li><a href="#liebefeld-on-site-projects">Liebefeld on-site projects</a></li>
   <li><a href="#evaluation">Evaluation</a></li>
@@ -27,6 +28,14 @@ The online round closed on **October 16, 2026**, with [awards announced on Octob
 </ul>
 
 </details>
+
+## Basel on-site projects
+
+The [Basel round](https://hackapertus.ch/regions/basel) took place on **December 4–5, 2026**, at FHNW Campus Dreispitz.
+
+- [Alpine Descent](https://github.com/KTFish/alpine-descent) — **Basel winner, team Alpine Descent.** Alpine Descent is a multilingual product knowledge assistant built on Apertus v1.5 for Hack Apertus Basel in the SFS track. It is aimed for SFS construction engineers (not SFS clients) in order to support them in domain questions that require lookups in documentation. Apertus was repurposed as a gate before a RAG pipeline by fine-tuning it via LoRA as a systemone decision model.
+- [Hotel Twin (GAKA)](https://github.com/khalidhammad402/basel-helbling) — **Basel second place, team FAU.** Gamified Avatar Knowledge Authentication (GAKA) enabling locked-out hotel guests without a keycard, phone or physical ID to recover room access at a concierge robot in under 90 seconds without biometric storage. Guests locate their record by first name and birth year (Layer 1), then rebuild a six-layer cartoon avatar with two mandatory "not-me" visual twists (Layer 2) for a deterministic match across 171.8 million combinations.
+- [BellBot](https://github.com/Calonca/BellBot) — **Basel third place, team PierCloud.net.** TrueDepth iPad hotel concierge that verifies returning guests at an empty reception desk with low false accepts/rejects and strict privacy. It scans a synthetic passport, runs deterministic document checks in code, passes checked fields to a fine-tuned Apertus v1.5 8B on the iPad to decide document-booking match, verifies live depth face, and speaks in English, German, French or Italian.
 
 ## Zurich on-site projects
 
