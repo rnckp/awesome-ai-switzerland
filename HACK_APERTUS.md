@@ -4,6 +4,8 @@
 
 Selected projects from [Hack Apertus](https://hackapertus.ch/), reviewed October 9–November 29, 2026. Inclusion requires an explicit code licence, project-specific documentation, substantive implementation and concrete Apertus use. This independent directory covers community prototypes and research tools based on published sources.
 
+**Link check, December 15, 2026.** Entries marked “report, PDF” link to team submissions archived by the organizers because the original repositories were no longer publicly accessible.
+
 The [official Hack Apertus project overview](https://hackapertus.ch/projects/overview) is the companion catalog maintained by the organizers. Its November 21 snapshot includes 224 online submissions and 21 Liebefeld projects. This list also includes qualifying projects found outside that catalog.
 
 **Code is Apache-2.0 unless stated otherwise.** Datasets, models, dependencies and source materials retain their own terms; licence notices without bundled licence text are identified separately.
@@ -187,7 +189,7 @@ The [Zürich round](https://hackapertus.ch/regions/zurich) took place on **Novem
 
 ### Other evidence and extraction workflows
 
-- [CiteOps](https://github.com/sidsri14/citeops) — Incident briefs from bounded, redacted log bundles with Apertus; checks reject invented event IDs and uncited hypotheses/actions.
+- [CiteOps (report, PDF)](https://hackapertus.github.io/projects/hackapertus/v1/current/reports/citeops.pdf) — Incident briefs from bounded, redacted log bundles with Apertus. Checks reject invented event IDs and uncited hypotheses or actions.
 - [ClearConsent](https://github.com/sese0318/clearconsent) — Research consent-form explanations with Apertus, quotation/number checks, missing-information questions and teach-back quizzes.
 - [KMU-Compliance-Check](https://github.com/alexsuter16/kmu-compliance-check) — Swiss online-shop pre-check against selected legal requirements, with Apertus judgments, source evidence and draft corrections; limited page coverage and model errors require legal review.
 - [LaporSiap](https://github.com/fadillaoegi/laporsiap-hacketon) — Indonesian scam-report preparation with Apertus, source-linked chronologies, mandatory review and export; it does not file reports.
@@ -204,11 +206,11 @@ The [Zürich round](https://hackapertus.ch/regions/zurich) took place on **Novem
 - [See It, Say It, Pick It — Asian Prompters](https://github.com/azamafridi23/see-it-say-it-pick-it-hack-apertus) — **Online Track 2A third place.** Object segmentation, scene graphs and Apertus planning/safety agents produce pick/place plans, clarification questions or refusals for the robotics challenge.
 - [See It, Say It, Pick It — Claw & Order](https://github.com/d-er/see-it-say-it-pick-it) — Open-model perception and scene geometry feed Apertus 1.5 8B pick/place reasoning, checked by rules and a bounded correction loop. Single-image geometry and development-set tuning limit validation. Challenge data: CC-BY-4.0.
 - [See It, Say It, Pick It — Nightcats](https://github.com/u826318/see-it-say-it-pick-it) — Local Apertus reasoning with open vision models, staged caches, action compilation and submitted development/held-out artifacts.
-- [See It, Say It, Pick It — Zemljic/Ryser](https://github.com/NoahZemljic/hack-apertus) — Apertus instruction parsing and planning with Qwen visual grounding, SAM segmentation and geometric scene graphs.
+- [See It, Say It, Pick It — Zemljic/Ryser (report, PDF)](https://hackapertus.github.io/projects/hackapertus/v1/current/reports/see-it-say-it-pick-it-vision-language-grounding-for-a-real-119q5v.pdf) — Apertus uses a scene graph and a natural-language instruction to plan robot actions, request clarification or decline a task.
 
 ## Education, interviews and language
 
-- [StudyBridge](https://github.com/dukeoghenefejiroduke/studybridge-apertus/tree/main/track_2b) — Apertus study-material Q&A with retrieval, citations, quizzes and learner-progress tracking. One reported live request verifies basic integration, not tutoring effectiveness or answer accuracy.
+- [StudyBridge (report, PDF)](https://hackapertus.github.io/projects/hackapertus/v1/current/reports/studybridge-ai.pdf) — Apertus study-material Q&A with retrieval, citations, quizzes and learner-progress tracking. One reported live request verifies basic integration, not tutoring effectiveness or answer accuracy.
 - [Bewerbär](https://github.com/iatee/Hack-Apertus/tree/main/track_2a) — Apertus apprenticeship-interview practice in German, French, Italian and Swiss German, with voice integration and criteria-based feedback; dialect feedback is less reliable.
 - [Interview Coach — Next Question](https://github.com/aliskin/apertus-interview-coach) — Apertus interview practice with a deterministic controller, multilingual feedback and development simulations; official benchmark and consumer-GPU validation remain outstanding.
 - [Los emal!](https://github.com/Alise441/los-emal) — Zurich German listening practice with Apertus dialogue, comprehension feedback, speech tools and everyday scenarios; generated dialect lacks native-speaker evaluation.

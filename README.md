@@ -170,7 +170,7 @@ Supporting models: [pretraining toxicity classifier](https://huggingface.co/swis
 - [Evaluation dashboard source](https://github.com/swiss-ai/apertus-eval-dashboard) — Visualize results from Weights & Biases.
 - [Charter alignment benchmark](https://github.com/swiss-ai/swiss-ai-charter-alignment-benchmark) — Research scaffold for measuring adherence to charter articles.
 - [SwissLegalEvals](https://github.com/JoelNiklaus/SwissLegalEvals) — Independent Swiss legal benchmarks and [2026 Apertus comparison](https://github.com/JoelNiklaus/SwissLegalEvals/blob/main/blog/swiss-legal-evals-2026.md).
-- [DS-NLP Lab: Apertus 1.5 8B evaluation](https://blog.nlp-lab.ai/2026/07/29/Apertus15Bench.html) — Independent write-up; [earlier 8B result files](https://github.com/unisg-ics-dsnlp/Apertus8B-Instruct-Benchmark-Results).
+- [DS-NLP Lab: Apertus 1.5 8B evaluation](https://nlp-lab.ai/en/news/llm-benchmark-evaluation-apertus-1-5-8b/) — Independent write-up; [earlier 8B result files](https://github.com/unisg-ics-dsnlp/Apertus8B-Instruct-Benchmark-Results).
 - [Catalan local-model evaluation](https://github.com/lesantipodes/avaluacio-catala-local/tree/main/clam) — Softcatalà benchmark results for a Q8_0 build of the original Apertus 8B Instruct and comparison models. Apache-2.0 scripts. Quantization and hardware differ from Softcatalà’s published runs.
 - [OpenEuroLLM hallucination benchmark](https://github.com/OpenEuroLLM/oellm-hallucination) — Multilingual questions about real and invented entities, with comparison results for Apertus 8B Instruct. Apache-2.0 code and CC-BY-4.0 benchmark questions.
 - [GuideLLM](https://vllm-project.github.io/guidellm/main/) — Serving-load benchmarking tool used in the official ecosystem review.
@@ -270,7 +270,7 @@ Sources: official [directory](https://apertus-ai.org/pages/get-started/), [ecosy
 - [ZüriCityGPT OSS](https://oss.zuericitygpt.ch/) — Liip's Apertus-backed RAG demo over Zurich city website content.
 - [Amtsposcht](https://publicai.ch/news/2026-11-25-amtsposcht/) — Swiss AI Weeks prototype demonstrated by Public AI Switzerland. Uses Apertus 1.5 tool calling to query official gazettes by canton and cite original notices.
 - [Public AI for every commune](https://github.com/artfisica/zh-ai-weeks-build-a-public-ai-service-proposal) — Swiss AI Weeks prototype that maps administrative steps using Apertus 1.5 70B and official sources, with Markdown and PDF exports. Apache-2.0 code. Source coverage focuses on French-speaking Switzerland.
-- [FINMA regulatory-enquiry pilot](https://www.finma.ch/en/documentation/finma-publications/addresses-and-specialist-articles/referate-folder/20261103-rede-marlene-amstadt-sba/) — FINMA reports blind expert evaluation of Apertus and two other models running on its own hardware to draft replies to regulatory enquiries. Internal prototype.
+- [FINMA regulatory-enquiry pilot](https://www.finma.ch/en/documentation/finma-publications/addresses-and-specialist-articles/referate-folder/20261103-rede-marlene-amstad-sba/) — FINMA reports blind expert evaluation of Apertus and two other models running on its own hardware to draft replies to regulatory enquiries. Internal prototype.
 
 ### SDKs, automation, and application examples
 
