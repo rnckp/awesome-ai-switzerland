@@ -38,6 +38,15 @@ Track these distinctions explicitly:
 
 Verify present-day status rather than carrying forward assumptions from earlier research. Do not turn provider marketing into independent privacy, compliance, or benchmark claims. Generic API compatibility alone is not evidence of a tested integration. Check model and dataset licenses separately when describing them.
 
+### Community value and commercial content
+
+Apply the community value criteria in `CONTRIBUTING.md` to new submissions and existing entries. Prioritise original, freely accessible resources that help people use, understand or build on Apertus.
+
+- Compare the resource with the official documentation and existing entries. Identify what users can learn or do that those sources do not already cover. Generally exclude low-effort AI-generated content, repackaged documentation and substantial duplicates.
+- Check what is accessible without submitting personal information. Generally exclude resources that require personal details for information or services already available publicly elsewhere. Prefer the direct source and distinguish public content from gated material you could not verify.
+- Generally exclude marketing pages, lead-generation sites, promotional landing pages and submissions primarily aimed at traffic, backlinks or commercial leads. Base the assessment on observable content, access requirements and links. Avoid speculation about the submitter’s motives.
+- Include a commercial product or service only when you can verify a distinct Apertus-specific capability. Check that contributors disclose any affiliation with the submitted resource.
+
 ## Maintenance scripts
 
 Run from the repository root with `uv`. The package supports Python 3.13+; `.python-version` selects Python 3.14 by default. Use the committed lockfile; a content update does not require dependency upgrades.
