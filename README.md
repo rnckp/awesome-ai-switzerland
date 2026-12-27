@@ -104,7 +104,6 @@ Supporting models: [pretraining toxicity classifier](https://huggingface.co/swis
 - [model-launch](https://github.com/swiss-ai/model-launch) — Alps model-launch CLI and official [1.5 inference Dockerfile](https://github.com/swiss-ai/model-launch/blob/main/images/vllm_apertus_1.5_release/Dockerfile).
 - [serving-api](https://github.com/swiss-ai/serving-api) and [llm-proxy](https://github.com/swiss-ai/llm-proxy) — Swiss AI serving frontend, API proxy, and access-control infrastructure.
 - [OpenTela](https://github.com/swiss-ai/OpenTela) — Distributed compute orchestration used by Swiss AI serving; [upstream project](https://github.com/eth-easl/OpenTela).
-- [gh200-wheels](https://github.com/swiss-ai/gh200-wheels) — Wheels and images for NVIDIA Grace Hopper hardware.
 - [model-compatibility-suite](https://github.com/swiss-ai/model-compatibility-suite) — Endpoint conformance and capability checks.
 
 ## Datasets and transparency
@@ -240,18 +239,16 @@ Sources: official [directory](https://apertus-ai.org/pages/get-started/), [ecosy
 | ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------- |
 | Swisscom         | [Apertus 1.5 70B docs](https://docs.cloud.swisscom.ch/guide/cloud-services/aip/models/apertus-1_5_70B)                                                                                                                                  | Swiss AI Platform API.                        |
 | Infomaniak       | [AI Services catalog](https://www.infomaniak.com/en/hosting/ai-services/open-source-models)                                                                                                                                             | Swiss-hosted API; lists 1.5 70B as beta.      |
-| PHOENIQS / KVANT | [Active models](https://documentation.kvant.cloud/maas/active-models/)                                                                                                                                                                  | Enterprise model service.                     |
-| Safe Swiss Cloud | [Private AI](https://safeswisscloud.com/en/private-ai/)                                                                                                                                                                                 | Managed private AI; lists 1.5 70B.            |
+| PHOENIQS / KVANT | [Active models](https://documentation.kvant.cloud/en/maas/active-models)                                                                                                                                                                | 1.5 70B via `inference-apertus-v15-70b`.      |
 | stepping stone   | [AI on demand](https://www.stepping-stone.ch/en/products/artificial-intelligence/ai-on-demand-powered-by-swiss-ai-initiative) · [deployment notes](https://wiki.stoney-cloud.com/wiki/AI_on_demand:_apertus-ai/Apertus-v1.5-8B)         | Managed 1.5 8B service.                       |
 | Public AI        | [Chat](https://publicai.co/) · [developer platform](https://platform.publicai.co/) · [API reference](https://platform.publicai.co/api) | Hosted chat and API.                          |
 | Cloudflare Workers AI | [Apertus 1.5 8B model docs](https://developers.cloudflare.com/workers-ai/models/apertus-v1.5-8b/) | Hosted API with documented image input and function calling. Access requires a request. |
 | Featherless      | [Apertus catalog](https://featherless.ai/models?families=apertus) · [deployment guide](https://apertus-ai.org/docs/deploy/featherless/)                                                                                                 | Serverless inference.                         |
 | Regolo           | [Apertus model page](https://regolo.ai/models-archive/apertus-70b-2509/)                                                                                                                                                                | Original 70B via `apertus-70b`.               |
-| OnPrem AI        | [Model catalog](https://www.onprem.ai/en/ai-llm-models/)                                                                                                                                                                                | On-premise enterprise deployment and support. |
 
 ### Deploy on your own cloud infrastructure
 
-- [Exoscale](https://apertus-ai.org/docs/deploy/exoscale/) — Official guide and [dedicated inference offering](https://www.exoscale.com/ai-cloud-infrastructure/dedicated-inference/).
+- [Exoscale](https://community.exoscale.com/product/concrete-ai/quick-start/) — Concrete AI quickstart with an Apertus 1.5 70B chat request for a dedicated endpoint.
 - [AWS SageMaker AI](https://apertus-ai.org/docs/deploy/sagemaker/) — Draft official guide and [AWS walkthrough](https://aws.amazon.com/blogs/alps/switzerlands-open-source-apertus-llms-now-available-on-amazon-sagemaker-ai/).
 - [Microsoft Azure](https://apertus-ai.org/docs/deploy/azure/) — Draft official guide and [Azure Samples quickstart](https://github.com/Azure-Samples/swiss-llm-quickstart).
 - [Google Vertex AI](https://apertus-ai.org/docs/deploy/vertex/) — Draft official guide; requires a custom vLLM container.
@@ -261,11 +258,10 @@ Sources: official [directory](https://apertus-ai.org/pages/get-started/), [ecosy
 
 ### Chat, translation, and data tools
 
-- [Lumo by Proton](https://proton.me/blog/lumo-apertus-partnership) — Assistant with Apertus 1.5 selection.
-- [Euria](https://www.infomaniak.com/en/euria) — Infomaniak assistant with Apertus selection; [setup and kSuite integration](https://www.infomaniak.com/en/support/faq/2924/discover-euria-and-the-apertus-model).
+- [Lumo by Proton](https://proton.me/support/apertus-lumo) — How to select Apertus 1.5 in Lumo.
+- [Euria](https://www.infomaniak.com/en/support/faq/2924/euria-discover-and-use-the-swiss-ai-model-apertus) — How to select Apertus in Infomaniak’s assistant.
 - [Helvetra](https://helvetra.ch/) — Swiss-language translation with Apertus, including Swiss German dialects. MIT-licensed [web](https://github.com/Helvetra/frontend) and [iOS](https://github.com/Helvetra/ios) clients connect to the [Helvetra backend](https://github.com/Helvetra/backend).
 - [AI Potluck](https://www.aipotluck.org/chat) — Alpha chat with Apertus 1.5 routing and per-answer model/provider provenance. The [published source snapshot](https://github.com/currentai-org/alpha) includes chat and agent services. MIT code, with Apache-2.0 chat-ui-derived files and hosted-service dependencies.
-- [AskCH](https://github.com/xLongLink/askch) — Apertus 1.5 70B chat with an Infomaniak-backed agent, Swiss-service MCP tools and streamed tool traces. MIT prototype. Provider credentials are required and hosted-service claims were not independently verified.
 - [Open Data Editor](https://opendataeditor.okfn.org/) — Tabular-data editor with local AI; [source](https://github.com/okfn/opendataeditor) defaults to original Apertus 8B GGUF.
 - [ZüriCityGPT OSS](https://oss.zuericitygpt.ch/) — Liip's Apertus-backed RAG demo over Zurich city website content.
 - [Amtsposcht](https://publicai.ch/news/2026-11-25-amtsposcht/) — Swiss AI Weeks prototype demonstrated by Public AI Switzerland. Uses Apertus 1.5 tool calling to query official gazettes by canton and cite original notices.
@@ -281,7 +277,7 @@ Sources: official [directory](https://apertus-ai.org/pages/get-started/), [ecosy
 - [ApertusSharp](https://github.com/bhrnjica/ApertusSharp) — .NET client using Microsoft.Extensions.AI, with Semantic Kernel integration.
 - [Apertus n8n starter kit](https://github.com/aai-institute/apertus-n8n) — Python/curl extraction examples, three n8n workflows and local Ollama support; local tool calling is unsupported by the packaged model.
 - [Apertus AI workshop](https://github.com/blancsw/apertus-ai-workshop) — Infomaniak RAG using original Apertus 70B generation with separate embedding and reranking models.
-- [Emilie](https://github.com/veronica-builds/emilie) — Legal-document assistant with Apertus support and MCP case-law lookup.
+- [Emilie](https://github.com/veronicalopezai/emilie) — Legal-document assistant with Apertus support and MCP case-law lookup.
 - [CertusAI](https://github.com/saurluca/CertusAI) — Swiss AI Weeks 2025 legal assistant using Apertus.
 - [Farmly](https://github.com/Kirchenfeldrobotics/Farmly-Swiss-AI-Weeks) — Liebefeld Swiss AI Weeks **2025** parcel-sharing prototype: original Apertus 70B request extraction, Flutter client and route-matching backend. PolyForm Noncommercial 1.0.0; external service credentials required.
 
@@ -296,9 +292,9 @@ The November 27–28, 2026 on-site round at Technopark Zürich produced prototyp
 ### Award recipients
 
 - [Alpine Descent](https://github.com/KTFish/alpine-descent) — **Basel winner, team Alpine Descent.** Alpine Descent is a multilingual product knowledge assistant built on Apertus v1.5 for Hack Apertus Basel in the SFS track. It is aimed for SFS construction engineers (not SFS clients) in order to support them in domain questions that require lookups in documentation. Apertus was repurposed as a gate before a RAG pipeline by fine-tuning it via LoRA as a systemone decision model.
-- [Hotel Twin (GAKA)](https://github.com/khalidhammad402/basel-helbling) — **Basel second place, team FAU.** Gamified Avatar Knowledge Authentication (GAKA) enabling locked-out hotel guests without a keycard, phone or physical ID to recover room access at a concierge robot in under 90 seconds without biometric storage. Guests locate their record by first name and birth year (Layer 1), then rebuild a six-layer cartoon avatar with two mandatory "not-me" visual twists (Layer 2) for a deterministic match across 171.8 million combinations.
+- [Hotel Twin (GAKA)](https://github.com/khalidhammad402/basel-helbling) — **Basel second place, team FAU.** Hotel guests recreate an avatar to recover room access. Apertus 1.5 interprets spoken instructions as interface actions. The backend validates each action and decides whether to grant access.
 - [BellBot](https://github.com/Calonca/BellBot) — **Basel third place, team PierCloud.net.** TrueDepth iPad hotel concierge that verifies returning guests at an empty reception desk with low false accepts/rejects and strict privacy. It scans a synthetic passport, runs deterministic document checks in code, passes checked fields to a fine-tuned Apertus v1.5 8B on the iPad to decide document-booking match, verifies live depth face, and speaks in English, German, French or Italian.
-- [ArchAI](https://github.com/kirtanp/hackpertus-archives) — **Liebefeld winner, team EDUCATION.** Swiss archive preparation and cited Q&A with Apertus 1.5, provenance-preserving exports, historical maps and evaluation tools. MIT code; archive data retain their terms, and citation checks do not establish answer correctness.
+- [ArchAI](https://github.com/swiss-archAI/archai) — **Liebefeld winner, team EDUCATION.** Swiss archive preparation and cited Q&A with Apertus 1.5, provenance-preserving exports, historical maps and evaluation tools. MIT code; archive data retain their terms, and citation checks do not establish answer correctness.
 - [B2Bern](https://github.com/Spaghetti-Overflow/hack-apertus-stregoni) — **Liebefeld second place, team Stregoni.** Apertus-assisted investment/expertise briefs with source-backed claims, review and export; combined end-to-end acceptance checks remain incomplete.
 - [Parlamentsthemen](https://github.com/prakash-aryan/parlamentsthemen) — **Liebefeld third place, team Invincibles.** Parliamentary topic monitoring with an Apertus-derived [LoRA adapter and classification head](https://huggingface.co/merabro/Apertus-ParlTopics-8B), review UI and chat-model explanations.
 - [Scrutineer](https://github.com/winsznx/scrutineer/tree/main/track_1b) — **Online Track 1B winner.** Multilingual Swiss federal-vote outcome benchmark with recorded Apertus responses, replayable scoring and a reported failed initial hypothesis.
