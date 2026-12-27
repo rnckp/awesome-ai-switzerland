@@ -14,6 +14,19 @@ For corrections, include the current link, replacement or evidence, and the date
 
 Add Hack Apertus projects to [HACK_APERTUS.md](HACK_APERTUS.md). The main README keeps award recipients and a small selection of other notable projects; keep their descriptions consistent with the full list.
 
+## Community value and commercial content
+
+We prioritise resources that provide clear, original and freely accessible value to the Apertus community.
+
+We generally exclude:
+
+- Marketing pages, lead-generation websites and promotional landing pages.
+- Resources that require personal information to access otherwise publicly available services or information.
+- Low-effort AI-generated content, repackaged documentation and substantially duplicate resources.
+- Submissions primarily intended to generate traffic, backlinks or commercial leads.
+
+Commercial products and services may be included when they provide a distinct, verifiable Apertus-specific capability. Contributors must disclose any affiliation with the submitted resource.
+
 ## Updating with an AI agent
 
 Ask the agent to read and follow [the maintenance skill](https://github.com/rnckp/awesome-ai-switzerland/blob/main/.agent/skills/update-awesome-ai-switzerland/SKILL.md). For example: “Use `.agent/skills/update-awesome-ai-switzerland/SKILL.md` to refresh the Apertus resources, verify changed links, and update the research notes.” The file is portable agent guidance; it does not need an authenticated connector.
